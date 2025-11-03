@@ -1,0 +1,548 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DRA - Your AI Stylist. Redefining Fashion with Intelligence.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #a855f7 0%, #ec4899 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.9) 0%, rgba(88, 28, 135, 0.3) 100%),
+                        url('https://images.unsplash.com/photo-1558769132-cb1aea1f1be8?w=1600&h=900&fit=crop') center/cover;
+        }
+        
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .glow-box:hover {
+            box-shadow: 0 0 40px rgba(168, 85, 247, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-black text-white antialiased">
+    
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 border-b border-white/10" style="background: rgba(0, 0, 0, 0.8); backdrop-filter: blur(12px);">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="text-2xl font-semibold tracking-tighter">DRA</div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-sm text-gray-300 hover:text-white transition-colors">Home</a>
+                    <a href="#about" class="text-sm text-gray-300 hover:text-white transition-colors">About</a>
+                    <a href="#features" class="text-sm text-gray-300 hover:text-white transition-colors">Features</a>
+                    <a href="#how-it-works" class="text-sm text-gray-300 hover:text-white transition-colors">How It Works</a>
+                    <a href="#explore" class="text-sm text-gray-300 hover:text-white transition-colors">Explore</a>
+                    <a href="#contact" class="text-sm text-gray-300 hover:text-white transition-colors">Contact</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button class="hidden sm:block text-sm text-gray-300 hover:text-white transition-colors">Sign In</button>
+                    <button class="px-4 py-2 bg-purple-600 hover:bg-purple-700 text-white text-sm font-medium rounded-lg transition-all">
+                        Get Started
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black/50"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 relative z-10">
+            <div class="text-center max-w-4xl mx-auto">
+                <div class="inline-flex items-center space-x-2 px-4 py-2 rounded-full glass mb-8">
+                    <i data-lucide="sparkles" class="w-4 h-4 text-purple-400"></i>
+                    <span class="text-sm text-gray-300">AI-Powered Fashion Revolution</span>
+                </div>
+                <h1 class="text-5xl sm:text-6xl lg:text-7xl font-semibold tracking-tight mb-6">
+                    Your AI Stylist.<br>
+                    <span class="gradient-text">Redefining Fashion</span><br>
+                    with Intelligence.
+                </h1>
+                <p class="text-lg sm:text-xl text-gray-400 mb-12 max-w-2xl mx-auto">
+                    Discover personalized outfits, get AI-powered styling advice, and virtually try on clothes before buying. Fashion meets intelligence.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <button class="w-full sm:w-auto px-8 py-4 bg-purple-600 hover:bg-purple-700 text-white font-medium rounded-lg transition-all flex items-center justify-center space-x-2 group">
+                        <span>Try DRA AI</span>
+                        <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                    </button>
+                    <button class="w-full sm:w-auto px-8 py-4 glass hover:bg-white/5 text-white font-medium rounded-lg transition-all">
+                        Explore Collection
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i data-lucide="chevron-down" class="w-6 h-6 text-gray-400"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-gradient-to-b from-black to-purple-950/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <div class="inline-block px-3 py-1 rounded-full text-xs font-medium text-purple-400 border border-purple-400/30 mb-6">
+                        About DRA
+                    </div>
+                    <h2 class="text-4xl sm:text-5xl font-semibold tracking-tight mb-6">
+                        Dress. Reflect. Amaze.
+                    </h2>
+                    <p class="text-lg text-gray-400 mb-6 leading-relaxed">
+                        We're blending artificial intelligence with fashion to make styling effortless, sustainable, and personalized. Our mission is to empower everyone to express their unique style with confidence.
+                    </p>
+                    <p class="text-lg text-gray-400 mb-8 leading-relaxed">
+                        DRA uses cutting-edge AI technology to analyze your preferences, body type, and lifestyle to deliver personalized fashion recommendations that truly reflect who you are.
+                    </p>
+                    <div class="glass rounded-2xl p-6 border-l-4 border-purple-500">
+                        <h3 class="text-xl font-semibold mb-3 flex items-center">
+                            <i data-lucide="target" class="w-5 h-5 mr-3 text-purple-400"></i>
+                            Our Vision
+                        </h3>
+                        <p class="text-gray-400">
+                            To revolutionize how people shop, style, and express themselves using AI — making fashion accessible, sustainable, and uniquely personal for everyone.
+                        </p>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="glass rounded-3xl overflow-hidden glow-box transition-all duration-500">
+                        <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=800&amp;h=1000&amp;fit=crop" alt="Fashion AI" class="w-full h-[600px] object-cover">
+                    </div>
+                    <div class="absolute -bottom-8 -left-8 glass rounded-2xl p-6 max-w-xs">
+                        <div class="flex items-center space-x-4 mb-3">
+                            <div class="w-12 h-12 rounded-full bg-purple-600 flex items-center justify-center">
+                                <i data-lucide="zap" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-semibold">50K+</div>
+                                <div class="text-sm text-gray-400">Outfits Styled</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-24 bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-block px-3 py-1 rounded-full text-xs font-medium text-purple-400 border border-purple-400/30 mb-6">
+                    Features
+                </div>
+                <h2 class="text-4xl sm:text-5xl font-semibold tracking-tight mb-6">
+                    Powered by <span class="gradient-text">Intelligence</span>
+                </h2>
+                <p class="text-lg text-gray-400">
+                    Experience fashion like never before with our AI-driven features designed to revolutionize your style journey.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Feature 1 -->
+                <div class="glass rounded-2xl p-8 hover:bg-white/5 transition-all duration-300 glow-box group">
+                    <div class="w-14 h-14 rounded-xl bg-purple-600/20 flex items-center justify-center mb-6 group-hover:bg-purple-600/30 transition-colors">
+                        <i data-lucide="scan-face" class="w-7 h-7 text-purple-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Virtual Try-On</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Upload your photo or use your camera to instantly try on outfits and see how they look on you before buying.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="glass rounded-2xl p-8 hover:bg-white/5 transition-all duration-300 glow-box group">
+                    <div class="w-14 h-14 rounded-xl bg-purple-600/20 flex items-center justify-center mb-6 group-hover:bg-purple-600/30 transition-colors">
+                        <i data-lucide="brain-circuit" class="w-7 h-7 text-purple-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">AI Style Recommendations</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Get personalized clothing suggestions based on your body type, weather conditions, and current fashion trends.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="glass rounded-2xl p-8 hover:bg-white/5 transition-all duration-300 glow-box group">
+                    <div class="w-14 h-14 rounded-xl bg-purple-600/20 flex items-center justify-center mb-6 group-hover:bg-purple-600/30 transition-colors">
+                        <i data-lucide="shirt" class="w-7 h-7 text-purple-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Smart Wardrobe</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Organize your existing clothes digitally and receive daily outfit combinations tailored to your schedule.
+                    </p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="glass rounded-2xl p-8 hover:bg-white/5 transition-all duration-300 glow-box group">
+                    <div class="w-14 h-14 rounded-xl bg-purple-600/20 flex items-center justify-center mb-6 group-hover:bg-purple-600/30 transition-colors">
+                        <i data-lucide="trending-up" class="w-7 h-7 text-purple-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Trend Insights</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Stay ahead with AI-powered trend analysis showing what's hot in fashion and how to style trending looks.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-24 bg-gradient-to-b from-black to-purple-950/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-block px-3 py-1 rounded-full text-xs font-medium text-purple-400 border border-purple-400/30 mb-6">
+                    How It Works
+                </div>
+                <h2 class="text-4xl sm:text-5xl font-semibold tracking-tight mb-6">
+                    Your Style Journey in <span class="gradient-text">4 Simple Steps</span>
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-8 relative">
+                <!-- Connecting Line -->
+                <div class="hidden md:block absolute top-16 left-0 right-0 h-0.5 bg-gradient-to-r from-purple-600 via-pink-500 to-purple-600" style="top: 4rem; margin: 0 10%;"></div>
+                
+                <!-- Step 1 -->
+                <div class="relative text-center">
+                    <div class="w-16 h-16 rounded-full bg-gradient-to-br from-purple-600 to-pink-600 flex items-center justify-center mx-auto mb-6 relative z-10">
+                        <i data-lucide="upload" class="w-8 h-8"></i>
+                    </div>
+                    <div class="glass rounded-2xl p-6">
+                        <div class="text-sm font-semibold text-purple-400 mb-2">Step 01</div>
+                        <h3 class="text-xl font-semibold mb-3">Upload</h3>
+                        <p class="text-gray-400 text-sm">
+                            Share your photo or preferences to help our AI understand your style and body type.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative text-center">
+                    <div class="w-16 h-16 rounded-full bg-gradient-to-br from-purple-600 to-pink-600 flex items-center justify-center mx-auto mb-6 relative z-10">
+                        <i data-lucide="scan" class="w-8 h-8"></i>
+                    </div>
+                    <div class="glass rounded-2xl p-6">
+                        <div class="text-sm font-semibold text-purple-400 mb-2">Step 02</div>
+                        <h3 class="text-xl font-semibold mb-3">Analyze</h3>
+                        <p class="text-gray-400 text-sm">
+                            Our AI analyzes your features, preferences, and lifestyle to curate perfect matches.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative text-center">
+                    <div class="w-16 h-16 rounded-full bg-gradient-to-br from-purple-600 to-pink-600 flex items-center justify-center mx-auto mb-6 relative z-10">
+                        <i data-lucide="sparkles" class="w-8 h-8"></i>
+                    </div>
+                    <div class="glass rounded-2xl p-6">
+                        <div class="text-sm font-semibold text-purple-400 mb-2">Step 03</div>
+                        <h3 class="text-xl font-semibold mb-3">Try-On</h3>
+                        <p class="text-gray-400 text-sm">
+                            Virtually try on recommended outfits and see how they look on you in real-time.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative text-center">
+                    <div class="w-16 h-16 rounded-full bg-gradient-to-br from-purple-600 to-pink-600 flex items-center justify-center mx-auto mb-6 relative z-10">
+                        <i data-lucide="shopping-bag" class="w-8 h-8"></i>
+                    </div>
+                    <div class="glass rounded-2xl p-6">
+                        <div class="text-sm font-semibold text-purple-400 mb-2">Step 04</div>
+                        <h3 class="text-xl font-semibold mb-3">Shop/Style</h3>
+                        <p class="text-gray-400 text-sm">
+                            Purchase your favorites or save them to your smart wardrobe for future styling.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Explore Collection Section -->
+    <section id="explore" class="py-24 bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-block px-3 py-1 rounded-full text-xs font-medium text-purple-400 border border-purple-400/30 mb-6">
+                    Explore
+                </div>
+                <h2 class="text-4xl sm:text-5xl font-semibold tracking-tight mb-6">
+                    Curated <span class="gradient-text">Collections</span>
+                </h2>
+                <p class="text-lg text-gray-400">
+                    Discover trending outfits handpicked by our AI and styled by fashion experts.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Outfit Card 1 -->
+                <div class="glass rounded-2xl overflow-hidden group hover:bg-white/5 transition-all duration-300 glow-box">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&amp;h=600&amp;fit=crop" alt="Outfit" class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-4 right-4 px-3 py-1 rounded-full text-xs font-medium bg-purple-600">
+                            Trending
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold mb-2">Summer Elegance</h3>
+                        <p class="text-gray-400 text-sm mb-4">Perfect for casual outings and beach vibes</p>
+                        <div class="flex gap-3">
+                            <button class="flex-1 px-4 py-2 bg-purple-600 hover:bg-purple-700 text-white text-sm font-medium rounded-lg transition-all">
+                                Try Virtually
+                            </button>
+                            <button class="px-4 py-2 glass hover:bg-white/10 text-white text-sm font-medium rounded-lg transition-all">
+                                <i data-lucide="bookmark" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Outfit Card 2 -->
+                <div class="glass rounded-2xl overflow-hidden group hover:bg-white/5 transition-all duration-300 glow-box">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=500&amp;h=600&amp;fit=crop" alt="Outfit" class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-4 right-4 px-3 py-1 rounded-full text-xs font-medium bg-pink-600">
+                            New
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold mb-2">Urban Chic</h3>
+                        <p class="text-gray-400 text-sm mb-4">Modern streetwear for the city explorer</p>
+                        <div class="flex gap-3">
+                            <button class="flex-1 px-4 py-2 bg-purple-600 hover:bg-purple-700 text-white text-sm font-medium rounded-lg transition-all">
+                                Try Virtually
+                            </button>
+                            <button class="px-4 py-2 glass hover:bg-white/10 text-white text-sm font-medium rounded-lg transition-all">
+                                <i data-lucide="bookmark" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Outfit Card 3 -->
+                <div class="glass rounded-2xl overflow-hidden group hover:bg-white/5 transition-all duration-300 glow-box">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500&amp;h=600&amp;fit=crop" alt="Outfit" class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-4 right-4 px-3 py-1 rounded-full text-xs font-medium bg-purple-600">
+                            Popular
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold mb-2">Professional Edge</h3>
+                        <p class="text-gray-400 text-sm mb-4">Sophisticated looks for work and meetings</p>
+                        <div class="flex gap-3">
+                            <button class="flex-1 px-4 py-2 bg-purple-600 hover:bg-purple-700 text-white text-sm font-medium rounded-lg transition-all">
+                                Try Virtually
+                            </button>
+                            <button class="px-4 py-2 glass hover:bg-white/10 text-white text-sm font-medium rounded-lg transition-all">
+                                <i data-lucide="bookmark" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <button class="px-8 py-4 glass hover:bg-white/5 text-white font-medium rounded-lg transition-all inline-flex items-center space-x-2">
+                    <span>View All Collections</span>
+                    <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-24 bg-gradient-to-b from-black to-purple-950/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="text-4xl sm:text-5xl font-semibold gradient-text mb-2">50K+</div>
+                    <div class="text-gray-400">Happy Users</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl sm:text-5xl font-semibold gradient-text mb-2">1M+</div>
+                    <div class="text-gray-400">Outfits Generated</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl sm:text-5xl font-semibold gradient-text mb-2">98%</div>
+                    <div class="text-gray-400">Satisfaction Rate</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl sm:text-5xl font-semibold gradient-text mb-2">24/7</div>
+                    <div class="text-gray-400">AI Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <div class="inline-block px-3 py-1 rounded-full text-xs font-medium text-purple-400 border border-purple-400/30 mb-6">
+                        Get In Touch
+                    </div>
+                    <h2 class="text-4xl sm:text-5xl font-semibold tracking-tight mb-6">
+                        Let's Build the <span class="gradient-text">Future of Fashion</span>
+                    </h2>
+                    <p class="text-lg text-gray-400 mb-8">
+                        Interested in partnering with us, investing, or simply learning more about DRA? We'd love to hear from you.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-xl bg-purple-600/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="mail" class="w-5 h-5 text-purple-400"></i>
+                            </div>
+                            <div>
+                                <div class="font-medium mb-1">Email Us</div>
+                                <div class="text-gray-400 text-sm">hello@dra.fashion</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-xl bg-purple-600/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="phone" class="w-5 h-5 text-purple-400"></i>
+                            </div>
+                            <div>
+                                <div class="font-medium mb-1">Call Us</div>
+                                <div class="text-gray-400 text-sm">+1 (555) 123-4567</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-xl bg-purple-600/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="map-pin" class="w-5 h-5 text-purple-400"></i>
+                            </div>
+                            <div>
+                                <div class="font-medium mb-1">Visit Us</div>
+                                <div class="text-gray-400 text-sm">San Francisco, CA</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass rounded-3xl p-8 lg:p-12">
+                    <form class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Full Name</label>
+                            <input type="text" placeholder="John Doe" class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:outline-none focus:border-purple-500 transition-colors text-white placeholder-gray-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Email Address</label>
+                            <input type="email" placeholder="john@example.com" class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:outline-none focus:border-purple-500 transition-colors text-white placeholder-gray-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Interest</label>
+                            <select class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:outline-none focus:border-purple-500 transition-colors text-white">
+                                <option class="bg-black">Partnership</option>
+                                <option class="bg-black">Investment</option>
+                                <option class="bg-black">Collaboration</option>
+                                <option class="bg-black">General Inquiry</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Message</label>
+                            <textarea rows="4" placeholder="Tell us about your interest..." class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:outline-none focus:border-purple-500 transition-colors text-white placeholder-gray-500 resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full px-8 py-4 bg-purple-600 hover:bg-purple-700 text-white font-medium rounded-lg transition-all flex items-center justify-center space-x-2">
+                            <span>Send Message</span>
+                            <i data-lucide="send" class="w-5 h-5"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-12 bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="text-2xl font-semibold tracking-tighter mb-4">DRA</div>
+                    <p class="text-gray-400 text-sm mb-6">
+                        Redefining fashion with AI-powered intelligence. Your personal stylist, reimagined.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-lg glass hover:bg-white/10 flex items-center justify-center transition-all">
+                            <i data-lucide="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-lg glass hover:bg-white/10 flex items-center justify-center transition-all">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-lg glass hover:bg-white/10 flex items-center justify-center transition-all">
+                            <i data-lucide="linkedin" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Product</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="#features" class="hover:text-white transition-colors">Features</a></li>
+                        <li><a href="#how-it-works" class="hover:text-white transition-colors">How It Works</a></li>
+                        <li><a href="#explore" class="hover:text-white transition-colors">Collections</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Pricing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Legal</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Cookie Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0">
+                <p class="text-gray-400 text-sm">© 2024 DRA. All rights reserved.</p>
+                <p class="text-gray-400 text-sm">Made for Entrepreneurship Development Program</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+
+</body></html>
